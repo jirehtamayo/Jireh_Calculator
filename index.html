@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body {
+        background: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: Calibri, sans-serif;
+    }
+
+    .calc-box {
+        width: 270px;
+        background: #8bc34a;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+    }
+
+    .calc-title {
+        text-align: center;
+        margin-bottom: 10px;
+        font-weight: bold;
+        font-size: 20px;
+        color: #333;
+    }
+
+    #screen {
+        width: 100%;
+        height: 50px;
+        font-size: 22px;
+        padding: 5px;
+        text-align: right;
+        border-radius: 8px;
+        border: 1px solid #aaa;
+        margin-bottom: 15px;
+    }
+
+    .buttons {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+    }
+
+    .btn {
+        padding: 12px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        background: #e3e6eb;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .btn:hover {
+        background: #d0d4da;
+        transform: scale(1.05);
+    }
+
+    .op { background: #ffff00; }
+    .op:hover { background: #ffd700; }
+
+    .equal { background: #4CAF50; color: white; }
+    .equal:hover { background: #3e8e41; }
+
+    .clear { background: #ff4d4d; color: white; }
+    .clear:hover { background: #e60000; }
+</style>
+</head>
+<body>
+
+<div class="calc-box">
+    <div class="calc-title">Modern Calculator</div>
+
+    <input type="text" id="screen" disabled>
+
+    <div class="buttons">
+        <button class="btn" onclick="press('1')">1</button>
+        <button class="btn" onclick="press('2')">2</button>
+        <button class="btn" onclick="press('3')">3</button>
+        <button class="btn op" onclick="press('+')">+</button>
+
+        <button class="btn" onclick="press('4')">4</button>
+        <button class="btn" onclick="press('5')">5</button>
+        <button class="btn" onclick="press('6')">6</button>
+        <button class="btn op" onclick="press('-')">-</button>
+
+        <button class="btn" onclick="press('7')">7</button>
+        <button class="btn" onclick="press('8')">8</button>
+        <button class="btn" onclick="press('9')">9</button>
+        <button class="btn op" onclick="press('*')">*</button>
+
+        <button class="btn" onclick="press('0')">0</button>
+        <button class="btn clear" onclick="clearScreen()">C</button>
+        <button class="btn equal" onclick="solve()">=</button>
+        <button class="btn op" onclick="press('/')">/</button>
+    </div>
+</div>
+
+
+
+</body>
+</html>
+
+<script src="script.js"></script>
